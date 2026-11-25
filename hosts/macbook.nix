@@ -50,6 +50,9 @@
   # Make zsh (the default macOS shell) load the nix environment.
   programs.zsh.enable = true;
 
+  # Use Touch ID instead of your password for `sudo` (e.g. `just switch`).
+  security.pam.services.sudo_local.touchIdAuth = true;
+
   # --- home-manager --------------------------------------------------------
 
   home-manager = {

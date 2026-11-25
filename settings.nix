@@ -12,17 +12,17 @@ rec {
 
   # Your macOS account name. Find it with: `whoami`
   # Yielder accounts usually look like `Firstname.Lastname`.
-  username = "Dries.TODO";
+  username = "Dries.Degroot";
 
   # Your home directory. Find it with: `echo $HOME`
-  homeDirectory = "/Users/Dries.TODO";
+  homeDirectory = "/Users/Dries.Degroot";
 
   # Where you cloned this repository.
   configDirectory = "${homeDirectory}/dries-nix";
 
   # Used for your git commits.
-  fullName = "Dries TODO";
-  email = "dries.todo@yielder.com";
+  fullName = "Dries de Groot";
+  email = "dries.degroot@yielder.com";
 
   # The CPU architecture of this Mac: `aarch64-darwin` for Apple Silicon
   # (M1/M2/M3/...), `x86_64-darwin` for an Intel Mac. Check with `uname -m`

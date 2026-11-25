@@ -40,9 +40,17 @@ in
   home.packages = [
     az
     pkgs.azure-storage-azcopy # `azcopy`: fast copies to/from Azure Storage.
+    pkgs.bicep # Bicep: write Azure infrastructure as code.
   ];
 
-  # Only show errors from `az`, not the warnings about previews and
-  # deprecations it prints on almost every command.
-  home.sessionVariables.AZURE_CORE_ONLY_SHOW_ERRORS = "true";
+  home.sessionVariables = {
+    # Only show errors from `az`, not the warnings about previews and
+    # deprecations it prints on almost every command.
+    AZURE_CORE_ONLY_SHOW_ERRORS = "true";
+
+    # Let `az bicep` / `az deployment` use the `bicep` installed above,
+    # instead of downloading its own copy (which doesn't run under nix).
+    AZURE_BICEP_USE_BINARY_FROM_PATH = "true";
+    AZURE_BICEP_CHECK_VERSION = "false";
+  };
 }

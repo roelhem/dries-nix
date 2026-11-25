@@ -1,7 +1,38 @@
 # The shell (zsh, the default on macOS).
-{ settings, ... }:
+{ pkgs, settings, ... }:
 
 {
+  # Handy command line tools.
+  home.packages = [
+    pkgs.ripgrep # `rg`: search through files, fast.
+    pkgs.fd # `fd`: find files by name, simpler than `find`.
+  ];
+
+  # `fzf`: fuzzy search. Ctrl+R searches your history, Ctrl+T finds files.
+  programs.fzf = {
+    enable = true;
+    enableZshIntegration = true;
+  };
+
+  # `bat`: like `cat`, with syntax highlighting and line numbers.
+  programs.bat.enable = true;
+
+  # `z <part of a folder name>`: jump to a folder you visited before.
+  programs.zoxide = {
+    enable = true;
+    enableZshIntegration = true;
+  };
+
+  # Starship: a prompt that shows the git branch, .NET/Node version and more.
+  programs.starship = {
+    enable = true;
+    enableZshIntegration = true;
+    settings = {
+      # Show the active Azure subscription (hidden by default).
+      azure.disabled = false;
+    };
+  };
+
   # Let home-manager manage ~/.zshrc. This is needed so that the environment
   # variables and tools (direnv, ...) from this configuration get loaded in
   # your terminal. Put your own shell settings here, not in ~/.zshrc directly,

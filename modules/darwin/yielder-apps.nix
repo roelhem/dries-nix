@@ -9,6 +9,7 @@
     "microsoft-edge"
     "microsoft-teams"
     "microsoft-azure-storage-explorer" # Browse Azure storage accounts.
+    "visual-studio-code" # Code editor.
   ];
 
   # Apps from the Mac App Store, installed with `mas`. The number is the app

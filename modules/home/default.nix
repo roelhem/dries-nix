@@ -21,6 +21,7 @@
     pkgs.just # Runs the commands in a `Justfile` (like the one in this repo).
     pkgs.jq # Work with JSON on the command line.
     pkgs.sqlcmd # Query SQL Server / Azure SQL databases.
+    pkgs.nodejs # Node.js (LTS) with `npm` and `npx`, for frontend tooling.
   ];
 
   # Your default email address, picked up by some tools.
