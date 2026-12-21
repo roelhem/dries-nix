@@ -59,6 +59,6 @@
     # "zap" keeps the Mac exactly as described here, but it also means that
     # anything you `brew install` by hand disappears on the next switch. Put
     # it in the configuration instead (or switch to "none").
-    onActivation.cleanup = "zap";
+    onActivation.cleanup = "none"; # Never remove apps on switch.
   };
 }

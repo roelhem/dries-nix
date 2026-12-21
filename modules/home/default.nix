@@ -10,6 +10,7 @@
     ./dotnet.nix
     ./azure.nix
     ./powershell.nix
+    ./tmux.nix
   ];
 
   home.username = settings.username;

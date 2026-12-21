@@ -76,6 +76,9 @@
     # Clone over https (works with the `gh` login) instead of ssh.
     settings.git_protocol = "https";
 
+    # `gh co <nr>`: check out a pull request.
+    settings.aliases.co = "pr checkout";
+
     # Let git use your `gh auth login` to access these hosts.
     gitCredentialHelper = {
       enable = true;

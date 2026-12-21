@@ -8,6 +8,12 @@
     pkgs.fd # `fd`: find files by name, simpler than `find`.
   ];
 
+  # Tools installed outside Nix in ~/.local/bin, such as `claude`.
+  home.sessionPath = [ "$HOME/.local/bin" ];
+
+  # Let `gh` use Yielder's GitHub Enterprise by default.
+  home.sessionVariables.GH_HOST = "yielder.ghe.com";
+
   # `fzf`: fuzzy search. Ctrl+R searches your history, Ctrl+T finds files.
   programs.fzf = {
     enable = true;
