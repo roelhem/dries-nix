@@ -18,6 +18,8 @@
       set -as terminal-features 'xterm-ghostty:extkeys:RGB'
       # Meldingen van Claude door laten naar Ghostty.
       set -g allow-passthrough on
+      # Scrollbalk naast elke pane, voor de geschiedenis in tmux.
+      set -g pane-scrollbars on
       # Splitsen met | en -, in de map van de huidige pane.
       bind | split-window -h -c "#{pane_current_path}"
       bind - split-window -v -c "#{pane_current_path}"
