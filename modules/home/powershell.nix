@@ -30,9 +30,6 @@
 
     # Read and write Excel files without Excel.
     pkgs.powershell-importexcel
-
-    # Query SQL Server, PostgreSQL and MySQL from PowerShell.
-    pkgs.powershell-simplysql
   ];
 
   # Add the modules folder of your nix profile to PSModulePath. PowerShell

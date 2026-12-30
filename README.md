@@ -8,8 +8,8 @@ Nix-configuratie voor de Yielder MacBook van Dries. Gebouwd met
 ## WAT ZIT ERIN
 
 - **Homebrew** (`modules/darwin/homebrew.nix`): Homebrew zelf en de apps die je opgeeft.
-- **Yielder-apps** (`modules/darwin/yielder-apps.nix`): Office, Teams, OneDrive, Azure VPN Client, Docker, VS Code, browsers.
-- **.NET** (`modules/home/dotnet.nix`): SDK 8 t/m 11, `dotnet ef`, `func` en NuGet-toegang tot de venecodev-feed.
+- **Yielder-apps** (`modules/darwin/yielder-apps.nix`): Ghostty, Docker, Teams, Azure Storage Explorer, Chrome en Edge.
+- **.NET** (`modules/home/dotnet.nix`): SDK 8, 10 en 11, `dotnet ef`, `func` en NuGet-toegang tot de venecodev-feed.
 - **Azure** (`modules/home/azure.nix`): `az` met extensies, `azcopy` en `bicep`.
 - **Git** (`modules/home/git.nix`): inloggen bij yielder.ghe.com, github.com en Azure DevOps, met `lazygit`, `delta` en `lefthook`.
 - **direnv** (`modules/home/direnv.nix`): laadt de omgeving van een project automatisch.
@@ -18,7 +18,7 @@ Nix-configuratie voor de Yielder MacBook van Dries. Gebouwd met
 - **Python** (`modules/home/default.nix`): `uv` voor projecten, pakketten en Python-versies.
 - **Terraform** (`modules/home/default.nix`): `terraform` voor de landingzone-repositories.
 - **Touch ID voor sudo** (`hosts/macbook.nix`).
-- **PowerShell** (`modules/home/powershell.nix`): `pwsh` met Az, Microsoft.Graph, ImportExcel en SimplySql via nix.
+- **PowerShell** (`modules/home/powershell.nix`): `pwsh` met Az, Microsoft.Graph en ImportExcel via nix.
 
 ## EERSTE INSTALLATIE
 
@@ -60,6 +60,8 @@ Nieuwe bestanden moet je eerst `git add`-en: een flake ziet alleen bestanden die
 
 ## LET OP
 
-- `homebrew.onActivation.cleanup = "zap"`: apps die je met de hand via `brew install`
-  installeert, verdwijnen bij de volgende `just switch`. Zet ze in de configuratie.
+- `homebrew.onActivation.cleanup = "none"`: apps die je met de hand via `brew install`
+  installeert, blijven staan, maar horen niet bij deze configuratie. Zet ze er liever in.
+- Office, OneDrive, Windows App en Azure VPN Client komen van IT (Intune). VS Code
+  installeer je zelf. Deze apps staan dus niet in de configuratie.
 - home-manager beheert `~/.zshrc`. Een bestaande versie krijgt de extensie `.backup`.
