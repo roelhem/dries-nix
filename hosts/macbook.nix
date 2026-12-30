@@ -50,6 +50,10 @@
   # Make zsh (the default macOS shell) load the nix environment.
   programs.zsh.enable = true;
 
+  # Link the PowerShell modules into your user profile, so that `pwsh` can
+  # find the ones installed in ../modules/home/powershell.nix.
+  environment.pathsToLink = [ "/share/powershell" ];
+
   # Use Touch ID instead of your password for `sudo` (e.g. `just switch`).
   security.pam.services.sudo_local.touchIdAuth = true;
 
