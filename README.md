@@ -11,10 +11,12 @@ Nix-configuratie voor de Yielder MacBook van Dries. Gebouwd met
 - **Yielder-apps** (`modules/darwin/yielder-apps.nix`): Office, Teams, OneDrive, Azure VPN Client, Docker, VS Code, browsers.
 - **.NET** (`modules/home/dotnet.nix`): SDK 8 t/m 11, `dotnet ef`, `func` en NuGet-toegang tot de venecodev-feed.
 - **Azure** (`modules/home/azure.nix`): `az` met extensies, `azcopy` en `bicep`.
-- **Git** (`modules/home/git.nix`): inloggen bij yielder.ghe.com, github.com en Azure DevOps.
+- **Git** (`modules/home/git.nix`): inloggen bij yielder.ghe.com, github.com en Azure DevOps, met `lazygit`, `delta` en `lefthook`.
 - **direnv** (`modules/home/direnv.nix`): laadt de omgeving van een project automatisch.
-- **Shell** (`modules/home/shell.nix`): zsh met starship, fzf, zoxide, bat, ripgrep en fd.
+- **Shell** (`modules/home/shell.nix`): zsh met starship, fzf, zoxide, bat, eza, ripgrep en fd.
 - **Node.js** (`modules/home/default.nix`): de LTS-versie met `npm` en `npx`.
+- **Python** (`modules/home/default.nix`): `uv` voor projecten, pakketten en Python-versies.
+- **Terraform** (`modules/home/default.nix`): `terraform` voor de landingzone-repositories.
 - **Touch ID voor sudo** (`hosts/macbook.nix`).
 - **PowerShell** (`modules/home/powershell.nix`): `pwsh` met Az, Microsoft.Graph, ImportExcel en SimplySql via nix.
 

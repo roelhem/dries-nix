@@ -68,6 +68,16 @@
     ];
   };
 
+  # `delta`: a clearer `git diff`, with colors and line numbers.
+  programs.delta = {
+    enable = true;
+    enableGitIntegration = true;
+    options.line-numbers = true;
+  };
+
+  # `lazygit`: a git screen in your terminal.
+  programs.lazygit.enable = true;
+
   # The GitHub CLI (`gh`): create pull requests, check CI, ... from the
   # terminal. Also used as the git login for the GitHub hosts below.
   programs.gh = {

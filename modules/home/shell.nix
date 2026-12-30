@@ -23,6 +23,14 @@
   # `bat`: like `cat`, with syntax highlighting and line numbers.
   programs.bat.enable = true;
 
+  # `eza`: a clearer `ls`. Also adds `ll` (details), `la` (hidden files) and
+  # `lt` (tree).
+  programs.eza = {
+    enable = true;
+    enableZshIntegration = true;
+    git = true; # Show the git status of files in `ll`.
+  };
+
   # `z <part of a folder name>`: jump to a folder you visited before.
   programs.zoxide = {
     enable = true;
